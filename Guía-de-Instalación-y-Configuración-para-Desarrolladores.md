@@ -27,7 +27,11 @@ Ejecuta los siguientes comandos para instalar Express.js y Mongoose como depende
 Ejecuta el siguiente comando para instalar EJS como dependencia de desarrollo:
 `npm install ejs `
 
-10. ¡Comienza a desarrollar!
+#. 10 Instala MongoDB:
+
+MongoDB es el gestor de bases de datos del proyecto, es necesario que descargues la versión community, la encontrarás en el siguiente link: https://www.mongodb.com/try/download/community
+
+# 10. ¡Comienza a desarrollar!
 Con todas las configuraciones e instalaciones realizadas, ya estás listo para empezar a desarrollar Visual Studio Code, Git, GitHub, Express.js, npm, Mongoose y EJS.
 
 Esta guía te proporciona los pasos iniciales para configurar el entorno y las herramientas necesarias para el desarrollo. Puedes seguir expandiendo el proyecto, creando rutas, modelos de base de datos y más vistas utilizando EJS.
