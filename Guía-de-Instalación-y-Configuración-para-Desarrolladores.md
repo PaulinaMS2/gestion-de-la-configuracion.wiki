@@ -27,7 +27,7 @@ Ejecuta los siguientes comandos para instalar Express.js y Mongoose como depende
 Ejecuta el siguiente comando para instalar EJS como dependencia de desarrollo:
 `npm install ejs `
 
-#. 9. Instala MongoDB:
+# 9. Instala MongoDB:
 MongoDB es el gestor de bases de datos del proyecto, es necesario que descargues la versión community, la encontrarás en el siguiente link: https://www.mongodb.com/try/download/community
 
 # 10. ¡Comienza a desarrollar!
