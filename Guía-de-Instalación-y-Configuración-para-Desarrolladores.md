@@ -15,6 +15,23 @@ Node.js incluye npm, por lo que solo necesitas instalar Node.js desde su sitio w
 # 5. Clonar el repositorio en Visual Studio Code:
 Abre Visual Studio Code y selecciona "Clonar Repositorio" desde la pestaña de control de código fuente. Ingresa la URL del repositorio creado en el paso anterior y clónalo en tu máquina.
 
-# 7. Inicializar el proyecto con npm:
+# 6. Inicializar el proyecto con npm:
 Abre una terminal dentro de Visual Studio Code y navega hasta la carpeta del proyecto clonado. Ejecuta el siguiente comando para inicializar el proyecto con npm y crear el archivo package.json:
 `npm init -y`
+
+# 8. Instalación de Express.js y Mongoose:
+Ejecuta los siguientes comandos para instalar Express.js y Mongoose como dependencias del proyecto:
+`npm install express mongoose`
+
+#.9 Instalación de EJS:
+Ejecuta el siguiente comando para instalar EJS como dependencia de desarrollo:
+`npm install ejs `
+
+10. ¡Comienza a desarrollar!
+Con todas las configuraciones e instalaciones realizadas, ya estás listo para empezar a desarrollar Visual Studio Code, Git, GitHub, Express.js, npm, Mongoose y EJS.
+
+Esta guía te proporciona los pasos iniciales para configurar el entorno y las herramientas necesarias para el desarrollo. Puedes seguir expandiendo el proyecto, creando rutas, modelos de base de datos y más vistas utilizando EJS.
+
+Recuerda hacer uso del repositorio y desarrollar tus debidas tareas asignadas.
+
+Recuerda que, a medida que desarrollas, siempre es importante documentar tu código, mantener un flujo de trabajo ordenado con Git y realizar confirmaciones periódicas para mantener un control de versiones efectivo en GitHub. ¡Buena suerte!
