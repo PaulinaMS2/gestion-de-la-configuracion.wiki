@@ -19,9 +19,9 @@ Abre Visual Studio Code y selecciona "Clonar Repositorio" desde la pestaña de c
 Abre una terminal dentro de Visual Studio Code y navega hasta la carpeta del proyecto clonado. Ejecuta el siguiente comando para inicializar el proyecto con npm y crear el archivo package.json:
 `npm init -y`
 
-# 7. Instalación de Express.js y Mongoose:
+# 7. Instalación de Express.js, Mongoose y Nodemon:
 Ejecuta los siguientes comandos para instalar Express.js y Mongoose como dependencias del proyecto:
-`npm install express mongoose`
+`npm install express mongoose nodemon`
 
 # 8. Instalación de EJS:
 Ejecuta el siguiente comando para instalar EJS como dependencia de desarrollo:
