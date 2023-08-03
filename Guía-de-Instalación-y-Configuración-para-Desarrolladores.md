@@ -25,7 +25,8 @@ Ejecuta los siguientes comandos para instalar Express.js y Mongoose como depende
 
 # 8. Instalación de EJS y EJS-MATE:
 Ejecuta los siguientes comandos para instalar EJS y EJS-MATE como dependencias de desarrollo:
-`npm install ejs ` `npm install ejs-mate ` 
+`npm install ejs `
+`npm install ejs-mate ` 
 
 
 # 9. Instalación de MongoDB:
