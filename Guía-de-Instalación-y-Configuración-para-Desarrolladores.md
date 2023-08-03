@@ -23,9 +23,10 @@ Abre una terminal dentro de Visual Studio Code y navega hasta la carpeta del pro
 Ejecuta los siguientes comandos para instalar Express.js y Mongoose como dependencias del proyecto:
 `npm install express mongoose nodemon`
 
-# 8. Instalación de EJS:
-Ejecuta el siguiente comando para instalar EJS como dependencia de desarrollo:
-`npm install ejs `
+# 8. Instalación de EJS y EJS-MATE:
+Ejecuta los siguientes comandos para instalar EJS y EJS-MATE como dependencia de desarrollo:
+`npm install ejs ` `npm install ejs-mate ` 
+
 
 # 9. Instalación de MongoDB:
 MongoDB es el gestor de bases de datos del proyecto, es necesario que descargues la versión community, la encontrarás en el siguiente link: https://www.mongodb.com/try/download/community
