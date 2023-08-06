@@ -1,0 +1,2 @@
+JOI es una herramienta que nos permitirá hacer validaciones a objetos de Javascript.Es usada en el proyecto para hacer las validaciones de algunos objetos como los campamentos, nos permite simplificar el código al no validar cada atributo de un objeto, sino que nos permite crear Schemas de un objeto para poder validarlos en una sola función. Joi incluye diferentes métodos propios para validaciones, podras encontrar su documentación aquí:
+[Documentación JOI](https://joi.dev/api/?v=17.9.1)
