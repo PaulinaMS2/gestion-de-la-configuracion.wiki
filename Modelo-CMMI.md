@@ -4,11 +4,16 @@ El CMMI proporciona un conjunto de mejores prácticas y lineamientos que las org
 
 ## Los niveles de madurez en el CMMI se dividen en cinco:
 
-### Inicial: Los procesos son impredecibles y no están controlados de manera consistente.
-Gestionado: Los procesos están planificados, ejecutados y monitoreados de manera controlada.
-Definido: Los procesos se estandarizan y documentan para una ejecución consistente.
-Cuantitativamente gestionado: Los procesos se controlan cuantitativamente para lograr objetivos específicos de calidad y desempeño.
-Optimizado: Los procesos se mejoran continuamente mediante la retroalimentación y la innovación.
+### Inicial: 
+Los procesos son impredecibles y no están controlados de manera consistente.
+### Gestionado: 
+Los procesos están planificados, ejecutados y monitoreados de manera controlada.
+### Definido: 
+Los procesos se estandarizan y documentan para una ejecución consistente.
+### Cuantitativamente gestionado: 
+Los procesos se controlan cuantitativamente para lograr objetivos específicos de calidad y desempeño.
+### Optimizado: 
+Los procesos se mejoran continuamente mediante la retroalimentación y la innovación.
 
 ## ¿Por qué debe usarse un modelo?
 Si no se dispone de un modelo de cómo funcionan las organizaciones, qué funciones necesitan y cómo interactúan estas funciones, es difícil encauzar los esfuerzos de mejora. Un modelo nos permite comprender los elementos específicos de las organizaciones y ayuda a formular y a hablar de lo que hay que mejorar y de cómo se pueden lograr dichas mejoras.
