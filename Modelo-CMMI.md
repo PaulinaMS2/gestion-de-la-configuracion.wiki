@@ -4,7 +4,7 @@ El CMMI proporciona un conjunto de mejores prácticas y lineamientos que las org
 
 ## Los niveles de madurez en el CMMI se dividen en cinco:
 
-Inicial: Los procesos son impredecibles y no están controlados de manera consistente.
+### Inicial: Los procesos son impredecibles y no están controlados de manera consistente.
 Gestionado: Los procesos están planificados, ejecutados y monitoreados de manera controlada.
 Definido: Los procesos se estandarizan y documentan para una ejecución consistente.
 Cuantitativamente gestionado: Los procesos se controlan cuantitativamente para lograr objetivos específicos de calidad y desempeño.
