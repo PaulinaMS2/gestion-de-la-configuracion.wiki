@@ -3,12 +3,12 @@ Express-session es una librería de middleware para la gestión de sesiones en a
 ## Instalación
 Para integrar express-session en tu proyecto, sigue estos pasos:
 
-1.Instalación: 
+1. .Instalación: 
 Abre tu terminal y ejecuta el siguiente comando para instalar express-session usando npm (Node Package Manager):
 `npm install express-session
 `
-2.Configuración: 
-En tu archivo de configuración principal (por ejemplo, app.js o server.js), importa express-session y configúralo como middleware de Express. Asegúrate de tener Express.js ya instalado en tu proyecto.
+2. Configuración: 
+En tu archivo de configuración principal (por ejemplo, app.js o server.js), importa express-session y configúralo como middleware de Express. Asegúrate de tener Express.js ya instalado en tu proyecto:
 
 `const express = require('express');
 const session = require('express-session');
