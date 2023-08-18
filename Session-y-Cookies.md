@@ -12,9 +12,11 @@ En tu archivo de configuración principal (por ejemplo, app.js o server.js), imp
 
 3. Opciones de Configuración:
 Puedes ajustar la configuración de express-session según tus necesidades. Algunas opciones comunes incluyen:
+
 * secret: Una cadena secreta utilizada para firmar las cookies. Mantén esto seguro y fuera del código fuente.
 * resave: Establece si se debe volver a guardar la sesión en cada solicitud, incluso si no se ha modificado.
 * saveUninitialized: Indica si se debe guardar una sesión que aún no ha sido modificada.
+
 ¡Listo! Ahora tienes express-session instalado y configurado en tu proyecto. Puedes comenzar a utilizarlo para administrar las sesiones de usuario en tu aplicación Express.js.
 
 Recuerda consultar la documentación oficial de [express-session](https://www.npmjs.com/package/express-session) para obtener más detalles sobre sus características y opciones de configuración.
