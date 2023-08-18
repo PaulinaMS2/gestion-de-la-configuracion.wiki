@@ -8,22 +8,8 @@ Abre tu terminal y ejecuta el siguiente comando para instalar express-session us
 `npm install express-session
 `
 2. Configuración: 
-En tu archivo de configuración principal (por ejemplo, app.js o server.js), importa express-session y configúralo como middleware de Express. Asegúrate de tener Express.js ya instalado en tu proyecto:
+En tu archivo de configuración principal (por ejemplo, app.js o server.js), importa express-session y configúralo como middleware de Express. Asegúrate de tener Express.js ya instalado en tu proyecto
 
-`const express = require('express');
-const session = require('express-session');
-
-const app = express();
-
-// Configura express-session
-app.use(session({
-  secret: 'tu_secreto_aqui',
-  resave: false,
-  saveUninitialized: true
-}));
-
-// Resto de tu configuración y rutas...
-`
 3. Opciones de Configuración:
 Puedes ajustar la configuración de express-session según tus necesidades. Algunas opciones comunes incluyen:
 -secret: Una cadena secreta utilizada para firmar las cookies. Mantén esto seguro y fuera del código fuente.
