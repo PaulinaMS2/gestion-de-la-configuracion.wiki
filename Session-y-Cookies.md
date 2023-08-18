@@ -24,7 +24,8 @@ app.use(session({
 
 // Resto de tu configuración y rutas...
 `
-Opciones de Configuración: Puedes ajustar la configuración de express-session según tus necesidades. Algunas opciones comunes incluyen:
+3. Opciones de Configuración:
+Puedes ajustar la configuración de express-session según tus necesidades. Algunas opciones comunes incluyen:
 -secret: Una cadena secreta utilizada para firmar las cookies. Mantén esto seguro y fuera del código fuente.
 -resave: Establece si se debe volver a guardar la sesión en cada solicitud, incluso si no se ha modificado.
 -saveUninitialized: Indica si se debe guardar una sesión que aún no ha sido modificada.
