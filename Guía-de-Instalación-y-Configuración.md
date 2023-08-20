@@ -29,7 +29,7 @@ Abre una terminal dentro de Visual Studio Code y navega hasta la carpeta del pro
 
 # 7. Instalación de Express.js, Mongoose, Nodemon,method-override y Joi:
 Ejecuta los siguientes comandos para instalar Express.js y Mongoose como dependencias del proyecto:
-`npm install express mongoose nodemon method-override joi`
+`npm install express mongoose nodemon method-override joi connect-flash`
 
 # 8. Instalación de EJS y EJS-MATE:
 Ejecuta los siguientes comandos para instalar EJS y EJS-MATE como dependencias de desarrollo:
