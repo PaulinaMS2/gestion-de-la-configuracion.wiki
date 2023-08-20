@@ -1,16 +1,24 @@
-Para el desarrollo del proyecto es necesario instalar y configurar el entorno de desarrollo. A continuación están los pasos a seguir:
+Para el desarrollo y acceso del proyecto es necesario instalar y configurar el entorno. A continuación están los pasos a seguir:
 
-# 1. Instalación de Visual Studio Code:
-Descarga e instala Visual Studio Code desde su sitio web oficial: https://code.visualstudio.com/
+# 1. El sistema operativo:
+Para poder correr la aplicación necesitarás de un computador de 64x, con el sistema operativo Windows 10 instalado.
 
-# 2. Instalación de Git:
-Descarga e instala Git desde su sitio web oficial: https://git-scm.com/
+# 2. Instalación de Visual Studio Code:
+Descarga e instala Visual Studio Code desde su sitio web oficial: [Descarga Visual Studio Code aquí]( https://code.visualstudio.com/ ) en la opción Download for Windows, abre el archivo ejecutable una vez descargado y prosigue con la instalación.
 
-# 3. Creación de una cuenta en GitHub:
-Regístrate en GitHub si aún no tienes una cuenta: https://github.com/
+# 3. Instalación de Git:
+Descarga e instala Git desde su sitio web oficial: [Descarga Git aquí](https://git-scm.com/) en la opción Download for Windows, abre el archivo ejecutable una vez descargado y prosigue con la instalación.
 
-# 4. Instalación de Node.js y npm:
-Node.js incluye npm, por lo que solo necesitas instalar Node.js desde su sitio web oficial: https://nodejs.org/
+# 4. Creación de una cuenta en GitHub:
+Regístrate en GitHub si aún no tienes una cuenta: [Abre una cuenta en github aquí](https://github.com/) en la opción Sign Up si aún no tienes una cuenta, si ya la tienes, entra dando click en Sign in.
+
+# 5. Instalación de Node.js y npm:
+Node.js incluye npm, el gestor de dependencias del proyecto,por lo que solo necesitas instalar Node.js desde su sitio web oficial: [Descarga Node aquí](https://nodejs.org/) en la opción Descargar para Windows x64 en la versión 18.71.1 LTS, abre el archivo ejecutable una vez descargado y prosigue con la instalación.
+
+# 6. Instalación de MongoDBCompass:
+MongoDB es el gestor de bases de datos del proyecto, es necesario que descargues la versión community, la encontrarás en el siguiente link: [Descarga MongoDBCompass aquí](https://www.mongodb.com/try/download/community), baja un poco y dale click en el botón verde que dice Download para iniciar la descarga, asegúrate que sea la versión 7.0.0 o current, abre el archivo ejecutable una vez descargado y prosigue con la instalación.
+
+//Seguir...
 
 # 5. Clonar el repositorio en Visual Studio Code:
 Abre Visual Studio Code y selecciona "Clonar Repositorio" desde la pestaña de control de código fuente. Ingresa la URL del repositorio creado en el paso anterior y clónalo en tu máquina.
