@@ -36,10 +36,6 @@ Ejecuta los siguientes comandos para instalar EJS y EJS-MATE como dependencias d
 `npm install ejs `
 `npm install ejs-mate ` 
 
-
-# 9. Instalación de MongoDB:
-MongoDB es el gestor de bases de datos del proyecto, es necesario que descargues la versión community, la encontrarás en el siguiente link: https://www.mongodb.com/try/download/community
-
 # 10. ¡Comienza a desarrollar!
 Con todas las configuraciones e instalaciones realizadas, ya estás listo para empezar a desarrollar.
 
