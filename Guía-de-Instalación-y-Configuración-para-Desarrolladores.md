@@ -1,7 +1,7 @@
 Para el desarrollo y acceso del proyecto es necesario instalar y configurar el entorno. A continuación están los pasos a seguir:
 
-# 1. El sistema operativo:
-Para poder correr la aplicación necesitarás de un computador de 64x, con el sistema operativo Windows 10 instalado.
+# 1. El sistema operativo y navegador:
+Para poder correr la aplicación necesitarás de un computador de 64x, con el sistema operativo Windows 10 instalado, y un navegador de tu preferencia, la recomendación es Google Chrome, [Descarga Google Chrome aquí](https://www.google.com/intl/es-419/chrome/)
 
 # 2. Instalación de Visual Studio Code:
 Descarga e instala Visual Studio Code desde su sitio web oficial: [Descarga Visual Studio Code aquí]( https://code.visualstudio.com/ ) en la opción Download for Windows, abre el archivo ejecutable una vez descargado y prosigue con la instalación.
