@@ -42,7 +42,7 @@ Y en los archivos de la carpeta, aparecerá dos nuevos archivo llamado "package.
 ![image](https://github.com/PaulinaMS2/gestion-de-la-configuracion/assets/81493031/2f6419e8-0162-4fca-8ea3-342577900175)
 
 Ahora, para instalar las dependencias usadas en el proyecto copia y pega el siguiente comando en la terminal:
-`npm install express mongoose nodemon method-override joi connect-flash ejs ejs-mate`
+`npm install express mongoose nodemon method-override joi connect-flash ejs ejs-mate passport-local passport mongoose passport-local-mongoose`
 
 Podrás visualizar que en la carpeta aparecerá un nuevo archivo llamado "node_modules":
 
