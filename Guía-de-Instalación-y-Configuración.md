@@ -58,7 +58,7 @@ Da click en el botón verde que dice "Connect" para conectarte a la base de dato
 
 # 11. Ejecución de la aplicación
 
-Por último, primero tendremos que ejecutar la conexión a la base de datos, para ello, copia y pega el siguiente comando en la terminal: `node .\seeds\index.js`, luego, te aparecerá en la terminal el mensaje: "Database Connected", esto significa que la base de datos fue conectada con éxito.
+Por último, tendremos que ejecutar la conexión a la base de datos, para ello, copia y pega el siguiente comando en la terminal: `node .\seeds\index.js`, luego, te aparecerá en la terminal el mensaje: "Database Connected", esto significa que la base de datos fue conectada con éxito.
 
 Ahora, ejecutaremos en un servidor local la aplicación, para ello copia y pega el siguiente comando en la terminal: `npm run dev`, te aparecerá lo siguiente en la terminal:
 
