@@ -70,7 +70,7 @@ Pon tu cursor encima de `"http://localhost:3000/campamentos"` en la terminal y p
 
 
 # Para desarrollares:
-## ##¡Comienza a desarrollar!
+## ¡Comienza a desarrollar!
 Con todas las configuraciones e instalaciones realizadas, ya estás listo para empezar a desarrollar.
 
 Esta guía te proporciona los pasos iniciales para configurar el entorno y las herramientas necesarias para el desarrollo. Puedes seguir expandiendo el proyecto, creando rutas, modelos de base de datos y más vistas utilizando EJS.
