@@ -13,13 +13,13 @@ Descarga e instala Git desde su sitio web oficial: [Descarga Git aquí](https://
 Regístrate en GitHub si aún no tienes una cuenta: [Abre una cuenta en github aquí](https://github.com/) en la opción Sign Up si aún no tienes una cuenta, si ya la tienes, entra dando click en Sign in.
 
 # 5. Instalación de Node.js y npm:
-Node.js incluye npm, el gestor de dependencias del proyecto,por lo que solo necesitas instalar Node.js desde su sitio web oficial: [Descarga Node aquí](https://nodejs.org/) en la opción Descargar para Windows x64 en la versión 18.71.1 LTS, abre el archivo ejecutable una vez descargado y prosigue con la instalación.
+Node.js incluye npm, el gestor de dependencias del proyecto, por lo que solo necesitas instalar Node.js desde su sitio web oficial: [Descarga Node aquí](https://nodejs.org/) en la opción Descargar para Windows x64 en la versión 18.71.1 LTS, abre el archivo ejecutable una vez descargado y prosigue con la instalación.
 
 # 6. Instalación de MongoDBCompass:
 MongoDB es el gestor de bases de datos del proyecto, es necesario que descargues la versión community, la encontrarás en el siguiente link: [Descarga MongoDBCompass aquí](https://www.mongodb.com/try/download/community), baja un poco y dale click en el botón verde que dice Download para iniciar la descarga, asegúrate que sea la versión 7.0.0 o current, abre el archivo ejecutable una vez descargado y prosigue con la instalación.
 
 # 7. Creación de carpeta, Visual Studio Code y terminal
-El siguiente paso es dirigirte a tu escritorio y crear una nueva carpeta con el nombre de tu preferencia, se recomienda nombrarlo App. Luego abre la aplicación de Visual Studio Code, en la parte superior izquierda encontrarás un menú de opciones, clickea en la opción "File" - "Open folder", luego se te abrirá tu explorador de archivos, busca la carpeta recién creada y selecciónala. Luego de abierta la carpeta dirígete nuevamente al menú en la parte superior derecha y clickea en la opcion "Terminal" - "New terminal", esto abrirá una terminal en la parte  de abajo del Visual Studio Code.
+El siguiente paso es dirigirte a tu escritorio y crear una nueva carpeta con el nombre de tu preferencia, se recomienda nombrarlo App. Luego abre la aplicación de Visual Studio Code, en la parte superior izquierda encontrarás un menú de opciones, clickea en la opción "File" - "Open folder", luego se te abrirá tu explorador de archivos, busca la carpeta recién creada y selecciónala. Luego de abierta la carpeta dirígete nuevamente al menú en la parte superior derecha y clickea en la opción "Terminal" - "New terminal", esto abrirá una terminal en la parte  de abajo del Visual Studio Code.
 
 * ![image](https://github.com/PaulinaMS2/gestion-de-la-configuracion/assets/81493031/4736fbf1-d8ec-49bf-a0cc-e007705cb60f)
 
@@ -50,11 +50,11 @@ Podrás visualizar que en la carpeta aparecerá un nuevo archivo llamado "node_m
 
 # 10. Conectar la base de datos
 
-Ahora es tiempo de conectar la base de datos del proyecto, para ello simplemente tendrás que abrir MongoDBCompass en tu computador, te aparecerá en la pantalla una vez abras la aplicación lo siguiente:
+Ahora es tiempo de conectar la base de datos del proyecto, para ello simplemente tendrás que abrir MongoDBCompass en tu computador, cuando abras la aplicación te aparecerá en pantalla lo siguiente:
 
 ![image](https://github.com/PaulinaMS2/gestion-de-la-configuracion/assets/81493031/e2ff5403-142e-43e3-aa94-89f1d45397b7)
 
-Da click en el botón verde que dice "Connect" para conectar la base de datos, luego, puedes minimzar la pestaña de MongoDBCompass.
+Da click en el botón verde que dice "Connect" para conectarte a la base de datos, luego, puedes minimizar la pestaña de MongoDBCompass.
 
 # 11. Ejecución de la aplicación
 
