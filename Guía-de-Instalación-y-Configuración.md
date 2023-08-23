@@ -28,7 +28,7 @@ El siguiente paso es dirigirte a tu escritorio y crear una nueva carpeta con el 
 # 8. Clonar el repositorio
 Una vez tengas la terminal abierta, da click después de la dirección de la carpeta para situar tu cursor en la terminal, la dirección debe parecerse a lo siguiente: `C:\Users\jeron\OneDrive\Escritorio\App3>` una vez hecho esto copia y pega el siguiente comando: `git clone https://github.com/PaulinaMS2/gestion-de-la-configuracion.git`, en el explorador de Visual Studio Code te aparecerá una carpeta llamada "gestion-de-la-configuracion". 
 
-Cuando hayas realizado lo anterior, deberás cambiar tu dirección en la consola a la nueva carpeta, para ello copia y pega el siguiente comando en la consola: `cd .\gestion-de-la-configuracion\`, luego, necesitas cambiar a la rama de desarrollo donde está el código de la aplicación, para ello, copia y pega en la terminal el siguiente comando: `git checkout Jerónimo_Bedoya_Bedoya-Paulina_Muñoz_Saldarriaga`, luego de esto, verás que en el editor de archivos, si das click en la carpeta "gestion-de-la-configuracion" aparecerán nuevos archivos.
+Cuando hayas realizado lo anterior, deberás cambiar tu dirección en la terminal a la nueva carpeta, para ello copia y pega el siguiente comando en la terminal: `cd .\gestion-de-la-configuracion\`, luego, necesitas cambiar a la rama de desarrollo donde está el código de la aplicación, para ello, copia y pega en la terminal el siguiente comando: `git checkout Jerónimo_Bedoya_Bedoya-Paulina_Muñoz_Saldarriaga`, luego de esto, verás que en el editor de archivos, si das click en la carpeta "gestion-de-la-configuracion" aparecerán nuevos archivos.
 
 ![image](https://github.com/PaulinaMS2/gestion-de-la-configuracion/assets/81493031/01527331-7cb0-42c1-9ea6-537645ffcc69)
 
