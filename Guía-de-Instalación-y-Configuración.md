@@ -71,6 +71,10 @@ Pon tu cursor encima de `"http://localhost:3000/campamentos"` en la terminal y p
 # 12. Como generar el archivo Build.
 Para generar el archivo build, copia y pega el siguiente comando en la terminal: `npm install -g express-generator`. Luego, para crear la carpeta copia y pega el siguiente comando en la terminal: `express --view=pug NaturalPlaces`. Podras visualizar que aparecerá una nueva carpeta en el explorador de archivos de la izquierda, dentro estará la carpeta bin.
 
+![image](https://github.com/PaulinaMS2/gestion-de-la-configuracion/assets/81493031/1721d718-f46d-4afe-babe-775567a89b43)
+
+Posteriormente, para la etapa de despliegue, se pasaran o se copiaran los archivos necesarios de la app Express a esta carpeta, para poder implementar el aplicativo en un servidor de producción.
+
 
 # Para desarrollares:
 ## ¡Comienza a desarrollar!
