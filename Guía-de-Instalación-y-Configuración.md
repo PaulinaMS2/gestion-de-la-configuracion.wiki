@@ -68,6 +68,9 @@ Pon tu cursor encima de `"http://localhost:3000/campamentos"` en la terminal y p
 
 ![image](https://github.com/PaulinaMS2/gestion-de-la-configuracion/assets/81493031/b0005ccd-734f-40df-b7d2-9292b297229d)
 
+# 12. Como generar el archivo Build.
+Para generar el archivo build, copia y pega el siguiente comando en la terminal: `npm install -g express-generator`. Luego, para crear la carpeta copia y pega el siguiente comando en la terminal: `express --view=pug NaturalPlaces`. Podras visualizar que aparecerá una nueva carpeta en el explorador de archivos de la izquierda, dentro estará la carpeta bin.
+
 
 # Para desarrollares:
 ## ¡Comienza a desarrollar!
