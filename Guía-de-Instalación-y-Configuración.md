@@ -18,15 +18,17 @@ Node.js incluye npm, el gestor de dependencias del proyecto, por lo que solo nec
 # 6. Instalación de MongoDBCompass:
 MongoDB es el gestor de bases de datos del proyecto, es necesario que descargues la versión community, la encontrarás en el siguiente link: [Descarga MongoDBCompass aquí](https://www.mongodb.com/try/download/community), baja un poco y dale click en el botón verde que dice Download para iniciar la descarga, asegúrate que sea la versión 7.0.0 o current, abre el archivo ejecutable una vez descargado y prosigue con la instalación.
 
+MongoDBCompass se abrirá una vez termine la instalación, puedes dejarlo abierto ya que en próximos pasos se usará.
+
 # 7. Creación de carpeta, Visual Studio Code y terminal
-El siguiente paso es dirigirte a tu escritorio y crear una nueva carpeta con el nombre de tu preferencia, se recomienda nombrarlo App. Luego abre la aplicación de Visual Studio Code, en la parte superior izquierda encontrarás un menú de opciones, clickea en la opción "File" - "Open folder", luego se te abrirá tu explorador de archivos, busca la carpeta recién creada y selecciónala. Luego de abierta la carpeta dirígete nuevamente al menú en la parte superior derecha y clickea en la opción "Terminal" - "New terminal", esto abrirá una terminal en la parte  de abajo del Visual Studio Code.
+El siguiente paso es dirigirte a tu escritorio y crear una nueva carpeta con el nombre de tu preferencia, se recomienda nombrarlo App. Luego abre la aplicación de Visual Studio Code, en la parte superior izquierda encontrarás un menú de opciones, clickea en la opción "File" - "Open folder", luego se te abrirá tu explorador de archivos, busca la carpeta recién creada y selecciónala. Luego de abierta la carpeta dirígete nuevamente al menú en la parte superior derecha y clickea en la opción "Terminal" - "New terminal", esto abrirá una terminal en la parte de abajo del Visual Studio Code.
 
 * ![image](https://github.com/PaulinaMS2/gestion-de-la-configuracion/assets/81493031/4736fbf1-d8ec-49bf-a0cc-e007705cb60f)
 
 * ![image](https://github.com/PaulinaMS2/gestion-de-la-configuracion/assets/81493031/78d14cd0-8250-496c-b9fb-83b651729871)
 
 # 8. Clonar el repositorio
-Una vez tengas la terminal abierta, da click después de la dirección de la carpeta para situar tu cursor en la terminal, la dirección debe parecerse a lo siguiente: `C:\Users\jeron\OneDrive\Escritorio\App3>` una vez hecho esto copia y pega el siguiente comando: `git clone https://github.com/PaulinaMS2/gestion-de-la-configuracion.git`, en el explorador de Visual Studio Code te aparecerá una carpeta llamada "gestion-de-la-configuracion". 
+Una vez tengas la terminal abierta, da click después de la dirección de la carpeta para situar tu cursor en la terminal, la dirección debe parecerse a lo siguiente: `C:\Users\jeron\OneDrive\Escritorio\App>` una vez hecho esto copia y pega el siguiente comando: `git clone https://github.com/PaulinaMS2/gestion-de-la-configuracion.git`, en el explorador de Visual Studio Code te aparecerá una carpeta llamada "gestion-de-la-configuracion". 
 
 Cuando hayas realizado lo anterior, deberás cambiar tu dirección en la terminal a la nueva carpeta, para ello copia y pega el siguiente comando en la terminal: `cd .\gestion-de-la-configuracion\`, luego, necesitas cambiar a la rama de desarrollo donde está el código de la aplicación, para ello, copia y pega en la terminal el siguiente comando: `git checkout Jerónimo_Bedoya_Bedoya-Paulina_Muñoz_Saldarriaga`, luego de esto, verás que en el editor de archivos, si das click en la carpeta "gestion-de-la-configuracion" aparecerán nuevos archivos.
 
@@ -56,7 +58,24 @@ Ahora es tiempo de conectar la base de datos del proyecto, para ello simplemente
 
 Da click en el botón verde que dice "Connect" para conectarte a la base de datos, luego, puedes minimizar la pestaña de MongoDBCompass.
 
-# 11. Ejecución de la aplicación
+# 11. Como generar el archivo Build.
+Para generar el archivo build, copia y pega el siguiente comando en la terminal: `npm install -g express-generator`. Luego, para crear la carpeta copia y pega el siguiente comando en la terminal: `express --view=pug NaturalPlaces`. Podras visualizar que aparecerá una nueva carpeta en el explorador de archivos de la izquierda, dentro estará la carpeta bin.
+
+Posteriormente, para la etapa de despliegue, se pasaran o se copiaran los archivos necesarios de la app Express a esta carpeta, para poder implementar el aplicativo en un servidor de producción.
+
+![image](https://github.com/PaulinaMS2/gestion-de-la-configuracion/assets/81493031/1721d718-f46d-4afe-babe-775567a89b43)
+
+## NOTA:
+
+En caso de que no te deje, o te aparezca un error parecido al siguiente en la terminal: `Running scripts is disabled on this system” o en español: "La ejecución de scripts está deshabilitada", tendrás que abrir la terminal Windows Powershell con permisos de administrador.
+
+![image](https://github.com/PaulinaMS2/gestion-de-la-configuracion/assets/81493031/f77dbeb4-20a9-4e61-8cb8-35c0e636f1fc)
+
+Luego copia y pega el siguiente comando: `Set-ExecutionPolicy Unrestricted`, te aparecerá un mensaje sobre el cambio de directiva de ejecución, copia en la terminal la palabra S o Y si el lenguaje es inglés. Luego vuelve y ejecuta el comando que generó el error en la terminal de Visual Studio Code que tenías abierta.
+
+![image](https://github.com/PaulinaMS2/gestion-de-la-configuracion/assets/81493031/e3fb9159-ed5a-4f81-956c-ac5af350e2ea)
+
+# 12. Ejecución de la aplicación
 
 Por último, tendremos que ejecutar la conexión a la base de datos, para ello, copia y pega el siguiente comando en la terminal: `node .\seeds\index.js`, luego, te aparecerá en la terminal el mensaje: "Database Connected", esto significa que la base de datos fue conectada con éxito.
 
@@ -64,16 +83,9 @@ Ahora, ejecutaremos en un servidor local la aplicación, para ello copia y pega 
 
 ![image](https://github.com/PaulinaMS2/gestion-de-la-configuracion/assets/81493031/5a377c4e-e1bc-4144-bcbf-9b89d5384af1)
 
-Pon tu cursor encima de `"http://localhost:3000/campamentos"` en la terminal y presiona "ctrl + click derecho", esto abrirá en tu navegador la aplicación:
+Pon tu cursor encima de "http://localhost:3000/campamentos" en la terminal y presiona "ctrl + click derecho", esto abrirá en tu navegador la aplicación:
 
 ![image](https://github.com/PaulinaMS2/gestion-de-la-configuracion/assets/81493031/b0005ccd-734f-40df-b7d2-9292b297229d)
-
-# 12. Como generar el archivo Build.
-Para generar el archivo build, copia y pega el siguiente comando en la terminal: `npm install -g express-generator`. Luego, para crear la carpeta copia y pega el siguiente comando en la terminal: `express --view=pug NaturalPlaces`. Podras visualizar que aparecerá una nueva carpeta en el explorador de archivos de la izquierda, dentro estará la carpeta bin.
-
-![image](https://github.com/PaulinaMS2/gestion-de-la-configuracion/assets/81493031/1721d718-f46d-4afe-babe-775567a89b43)
-
-Posteriormente, para la etapa de despliegue, se pasaran o se copiaran los archivos necesarios de la app Express a esta carpeta, para poder implementar el aplicativo en un servidor de producción.
 
 
 # Para desarrollares:
