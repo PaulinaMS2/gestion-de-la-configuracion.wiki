@@ -83,7 +83,7 @@ Ahora, ejecutaremos en un servidor local la aplicación, para ello copia y pega 
 
 ![image](https://github.com/PaulinaMS2/gestion-de-la-configuracion/assets/81493031/5a377c4e-e1bc-4144-bcbf-9b89d5384af1)
 
-Pon tu cursor encima de "http://localhost:3000/campamentos" en la terminal y presiona "ctrl + click derecho", esto abrirá en tu navegador la aplicación:
+Pon tu cursor encima de `http://localhost:3000/campamentos` en la terminal y presiona "ctrl + click derecho", esto abrirá en tu navegador la aplicación:
 
 ![image](https://github.com/PaulinaMS2/gestion-de-la-configuracion/assets/81493031/b0005ccd-734f-40df-b7d2-9292b297229d)
 
